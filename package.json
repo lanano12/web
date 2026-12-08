@@ -14,6 +14,6 @@
     "package": "python3 tools/package_site.py"
   },
   "devDependencies": {
-    "playwright": "1.65.1"
+    "playwright": "1.65.2"
   }
 }
